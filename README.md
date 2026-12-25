@@ -9,23 +9,6 @@
 
 An end-to-end healthcare analytics project exploring patient encounters, medical procedures, payer coverage, claim costs, and potential 30-day return encounters through Excel, Power Query, MySQL, Power BI, and DAX.
 
-> **Scope:** This repository uses only the information published in the source article. It documents the workflow, SQL patterns, model, dashboard design, and explicitly stated analytical considerations. It does not add unpublished patient-level records or transcribe image-only KPI values as new facts.
-
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
 
 ## Project overview
 
